@@ -1,4 +1,5 @@
 {
+  "cleanupPeriodDays": 3650,
   "env": {
     "CLAUDE_CODE_PLUGIN_DIRS": "~/.claude/desktop-mods/usage"
   },
@@ -13,7 +14,7 @@
     ],
     "defaultMode": "auto"
   },
-  "model": "claude-fable-5-2[1m]",
+  "model": "fable",
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -31,7 +32,6 @@
     "command": "bash \"$HOME/.claude/statusline-command.sh\"",
     "refreshInterval": 10
   },
-  "cleanupPeriodDays": 3650,
   "effortLevel": "medium",
   "modelSettings": {
     "claude-opus-5-5": {
@@ -43,8 +43,60 @@
   },
   "tui": "fullscreen",
   "showThinkingSummaries": true,
+  "skipDangerousModePermissionPrompt": true,
   "theme": "auto",
   "autoCompactEnabled": false,
   "switchModelsOnFlag": false,
-  "agentPushNotifEnabled": true
+  "agentPushNotifEnabled": true,
+  "spinnerVerbs": {
+    "mode": "replace",
+    "verbs": [
+      "Diffeomorphing",
+      "Homeomorphing",
+      "Homotoping",
+      "Isomorphing",
+      "Cohomologising",
+      "Sheafifying",
+      "Tensoring",
+      "Abelianising",
+      "Compactifying",
+      "Diagonalising",
+      "Orthogonalising",
+      "Orthonormalising",
+      "Triangulating",
+      "Quotienting",
+      "Foliating",
+      "Fibrating",
+      "Convolving",
+      "Eigendecomposing",
+      "Functorialising",
+      "Categorifying",
+      "Decategorifying",
+      "Symplectifying",
+      "Complexifying",
+      "Projectivising",
+      "Homogenising",
+      "Skolemising",
+      "Arithmetising",
+      "Uniformising",
+      "Desingularising",
+      "Holomorphising",
+      "Mollifying",
+      "Symmetrising",
+      "Antisymmetrising",
+      "Stratifying",
+      "Tessellating",
+      "Parametrising",
+      "Metrising",
+      "Topologising",
+      "Linearising",
+      "Bijecting",
+      "Surjecting",
+      "Exponentiating",
+      "Interpolating",
+      "Extrapolating",
+      "Axiomatising",
+      "Lemmatising"
+    ]
+  }
 }
