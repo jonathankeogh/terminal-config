@@ -2,6 +2,8 @@
 export PATH="$HOME/.local/bin:$PATH"
 
 alias agy-d='agy --dangerously-skip-permissions'
+# Antigravity CLI: push auto-compaction to the full context window
+export AGY_CLI_AUTO_COMPACT_OVERRIDE=100%
 
 # yazi shell wrapper: `y` cd's to yazi's last directory on quit (q); Q quits without cd
 y() {
