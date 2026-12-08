@@ -14,7 +14,7 @@
     ],
     "defaultMode": "auto"
   },
-  "model": "fable",
+  "model": "claude-fable-5-2[1m]",
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -32,22 +32,6 @@
     "command": "bash \"$HOME/.claude/statusline-command.sh\"",
     "refreshInterval": 10
   },
-  "effortLevel": "medium",
-  "modelSettings": {
-    "claude-opus-5-5": {
-      "effortLevel": "high"
-    },
-    "claude-fable-5-2": {
-      "effortLevel": "medium"
-    }
-  },
-  "tui": "fullscreen",
-  "showThinkingSummaries": true,
-  "skipDangerousModePermissionPrompt": true,
-  "theme": "auto",
-  "autoCompactEnabled": false,
-  "switchModelsOnFlag": false,
-  "agentPushNotifEnabled": true,
   "spinnerVerbs": {
     "mode": "replace",
     "verbs": [
@@ -98,5 +82,21 @@
       "Axiomatising",
       "Lemmatising"
     ]
-  }
+  },
+  "effortLevel": "medium",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "high"
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "medium"
+    }
+  },
+  "tui": "fullscreen",
+  "showThinkingSummaries": true,
+  "skipDangerousModePermissionPrompt": true,
+  "theme": "auto",
+  "autoCompactEnabled": false,
+  "switchModelsOnFlag": false,
+  "agentPushNotifEnabled": true
 }
